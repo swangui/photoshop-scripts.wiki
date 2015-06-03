@@ -1,5 +1,6 @@
 Save following codes as a jsx file
 
+```
 // this script is a variation of the script addTimeStamp.js that is installed with PH7
 
 if ( documents.length > 0 )
@@ -55,3 +56,4 @@ else
 {
 	alert( "You must have a document open to add the filename!" );
 }
+```
