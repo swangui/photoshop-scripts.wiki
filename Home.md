@@ -57,3 +57,7 @@ else
 	alert( "You must have a document open to add the filename!" );
 }
 ```
+
+References:
+http://www.adobe.com/devnet/photoshop/scripting.html
+http://blogs.adobe.com/jkost/2010/09/add-file-name-as-text-layer.html
